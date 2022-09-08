@@ -6,3 +6,6 @@ Rust
 
 ## Database
 PostgreSQL
+
+## Hosting
+AWS
