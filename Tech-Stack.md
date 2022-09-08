@@ -9,3 +9,8 @@ PostgreSQL
 
 ## Hosting
 AWS
+
+## CI/CD
+Jenkins
+Kubernetes
+Docker
